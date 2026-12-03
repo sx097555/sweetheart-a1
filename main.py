@@ -10,7 +10,7 @@ m=d['message'];M=d['mood'];N=d['name']
 u=[x[6:]for x in d['history']if x[:6]=='user: ']
 c=[x[11:]for x in d['history']if x[:11]=='companion: ']
 g={x.lower()for x in w(m)if len(x)>2}
-b=[x for x in u if any(len(y)>2and y.lower()in g for y in w(x))]
+b=[x for x in u if any(len(y)>2 and y.lower()in g for y in w(x))]
 r=[]
 for x in b:
  for y in n(x):
